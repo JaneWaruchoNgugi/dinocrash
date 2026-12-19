@@ -1,0 +1,1 @@
+{"cell": [240, 250], "foot": 12, "anims": {"idle": {"row": 0, "frames": 6}, "run": {"row": 1, "frames": 6}, "jump": {"row": 2, "frames": 6}, "land": {"row": 3, "frames": 6}, "fall": {"row": 4, "frames": 6}, "hurt": {"row": 5, "frames": 5}, "victory": {"row": 6, "frames": 6}, "collect": {"row": 7, "frames": 5}}}
